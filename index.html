@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonhagro • Chat IA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="main">
+  <section class="chatCard">
+    <button id="clearBtn" class="clearBtn">Limpar conversa</button>
+    <div class="intro">
+      <h1>Converse com Romário, IA da Sonhagro</h1>
+      <p>Atendimento sobre franquias, produtos e soluções financeiras para o agro.</p>
+      <div class="badges">
+        <span>Empréstimo</span>
+        <span>Consórcio</span>
+        <span>Financiamento PRONAF/PRONAMP</span>
+        <span>Adquirir franquias</span>
+      </div>
+    </div>
+    <div id="messages" class="messages"></div>
+    <form id="composer" class="composer">
+      <textarea id="userInput" placeholder="Escreva sua mensagem" rows="1"></textarea>
+      <button type="submit" id="sendBtn">Enviar</button>
+    </form>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+window.GEMINI_API_KEY='AIzaSyBmNZyEPDc0rf2CCriSo4qSWRP1H9sxS0w';
